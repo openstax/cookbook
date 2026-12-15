@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+* Change `TEACHER_CONTENT_DELETE_RECIPE` to remove `os-teacher-guide-only` content instead of `os-teacher`
+
 ## [v2.34.0] - 2026-11-16
 
 * Encode URLs before creating links in post_bake
