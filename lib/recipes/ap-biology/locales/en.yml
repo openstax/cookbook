@@ -18,3 +18,5 @@ en:
     critical-thinking: Critical Thinking Questions
     ap-test-prep: Test Prep for AP&#xAE;&#xA0;Courses
     science-practice: Science Practice Challenge Questions
+  no_print_table: This table is available in the %{link}.
+  no_print_table_link: online version
