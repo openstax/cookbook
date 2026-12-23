@@ -104,6 +104,21 @@ AP_BIOLOGY_RECIPE = Kitchen::BookRecipe.new(book_short_name: :ap_bio) do |doc, _
   BakeIframes.v1(book: book)
   BakeMathInParagraph.v1(book: book)
   BakeUnnumberedTables.v1(book: book)
+
+  # Show no-print tables on screen only; in print, point to the online version
+  book.tables('$.no-print').each do |table|
+    container = table.parent.has_class?('os-table') ? table.parent : table
+    container.wrap('<div data-type="switch">')
+    container.add_platform_media('screen')
+    link = "<a data-needs-rex-link=\"true\" href=\"/404-this-link-should-be-replaced\">#{
+            I18n.t(:no_print_table_link)}</a>"
+    container.append(sibling:
+      <<~HTML
+        <p data-media="print">#{I18n.t(:no_print_table, link: link)}</p>
+      HTML
+    )
+  end
+
   BakeFootnotes.v1(book: book)
   BakeIndex.v1(book: book)
   BakeCompositePages.v1(book: book)

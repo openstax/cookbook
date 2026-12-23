@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+* Replace no-print tables with media switch links in AP Bio
 * Change `TEACHER_CONTENT_DELETE_RECIPE` to remove `os-teacher-guide-only` content instead of `os-teacher`
 
 ## [v2.34.0] - 2026-11-16
